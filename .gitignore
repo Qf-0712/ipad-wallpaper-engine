@@ -1,0 +1,14 @@
+build/
+DerivedData/
+*.xcodeproj/
+WallpaperGallery/Info.plist
+.DS_Store
+Payload/
+*.ipa
+*.exe
+__pycache__/
+*.pyc
+电脑助手/更新记录/
+电脑助手/回收站/
+电脑助手/工具/最近同步.txt
+电脑助手/工具/usb_sync_state.json

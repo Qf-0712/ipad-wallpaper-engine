@@ -1,0 +1,106 @@
+[
+  {
+    "id": "sample-001",
+    "title": "晨曦渐变",
+    "kind": "image",
+    "path": "images/sample-001.jpg",
+    "tags": [
+      "原创示例",
+      "CC0"
+    ],
+    "desc": "原创抽象渐变示例（CC0）",
+    "width": 2360,
+    "height": 1640
+  },
+  {
+    "id": "sample-002",
+    "title": "极光波纹",
+    "kind": "image",
+    "path": "images/sample-002.jpg",
+    "tags": [
+      "原创示例",
+      "CC0"
+    ],
+    "desc": "原创抽象光影示例（CC0）",
+    "width": 2360,
+    "height": 1640
+  },
+  {
+    "id": "sample-003",
+    "title": "深海星环",
+    "kind": "image",
+    "path": "images/sample-003.jpg",
+    "tags": [
+      "原创示例",
+      "CC0"
+    ],
+    "desc": "原创抽象几何示例（CC0）",
+    "width": 2360,
+    "height": 1640
+  },
+  {
+    "id": "sample-004",
+    "title": "薄暮山影",
+    "kind": "image",
+    "path": "images/sample-004.jpg",
+    "tags": [
+      "原创示例",
+      "CC0"
+    ],
+    "desc": "原创抽象风景示例（CC0）",
+    "width": 2360,
+    "height": 1640
+  },
+  {
+    "id": "sample-005",
+    "title": "薄荷方格",
+    "kind": "image",
+    "path": "images/sample-005.jpg",
+    "tags": [
+      "原创示例",
+      "CC0"
+    ],
+    "desc": "原创抽象图案示例（CC0）",
+    "width": 2360,
+    "height": 1640
+  },
+  {
+    "id": "sample-006",
+    "title": "暖霞流线",
+    "kind": "image",
+    "path": "images/sample-006.jpg",
+    "tags": [
+      "原创示例",
+      "CC0"
+    ],
+    "desc": "原创抽象曲线示例（CC0）",
+    "width": 2360,
+    "height": 1640
+  },
+  {
+    "id": "sample-007",
+    "title": "靛蓝轨道",
+    "kind": "image",
+    "path": "images/sample-007.jpg",
+    "tags": [
+      "原创示例",
+      "CC0"
+    ],
+    "desc": "原创抽象轨道示例（CC0）",
+    "width": 2360,
+    "height": 1640
+  },
+  {
+    "id": "sample-008",
+    "title": "雾白折纸",
+    "kind": "image",
+    "path": "images/sample-008.jpg",
+    "tags": [
+      "原创示例",
+      "CC0"
+    ],
+    "desc": "原创抽象几何示例（CC0）",
+    "width": 2360,
+    "height": 1640
+  }
+]
